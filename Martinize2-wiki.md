@@ -1,1 +1,0 @@
-This wiki contains some useful tips and tricks how to use martinize2
